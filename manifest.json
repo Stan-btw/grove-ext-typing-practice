@@ -1,0 +1,76 @@
+{
+  "schema_version": 2,
+  "id": "typing-practice",
+  "name": "Typing Practice",
+  "description": "Clean typing speed & accuracy trainer with live WPM tracking and keyboard visual cues.",
+  "version": "1.0.0",
+  "sdk_version": "^1.0.0",
+  "author": {
+    "name": "Stan",
+    "url": "https://github.com/Stan-btw"
+  },
+  "repository": "https://github.com/Stan-btw/grove-ext-typing-practice",
+  "category": "utilities",
+  "icon": {
+    "lucide": "Keyboard",
+    "sfSymbol": "keyboard",
+    "emoji": "⌨️"
+  },
+  "runtime": "host-esm",
+  "entry": "dist/entry.js",
+  "keywords": [
+    "typing",
+    "type",
+    "practice",
+    "wpm",
+    "speed",
+    "keyboard"
+  ],
+  "capabilities": [
+    "spawn_windows",
+    "dashboard_tab"
+  ],
+  "dashboard": {
+    "section": "utilities",
+    "label": "Typing Practice",
+    "order": 20,
+    "embedded": true,
+    "popoutWindowId": "typing-practice"
+  },
+  "launcher": {
+    "commands": [
+      {
+        "id": "open-typing-practice",
+        "title": "Typing Practice",
+        "subtitle": "Improve your typing speed (WPM) and accuracy with quick runs",
+        "keywords": [
+          "typing",
+          "type",
+          "practice",
+          "wpm",
+          "speed",
+          "keyboard"
+        ],
+        "icon": {
+          "emoji": "⌨️"
+        },
+        "action": {
+          "type": "open_window",
+          "windowId": "typing-practice"
+        }
+      }
+    ]
+  },
+  "windows": [
+    {
+      "id": "typing-practice",
+      "label": "Typing Practice",
+      "width": 720,
+      "height": 480,
+      "singleInstance": true
+    }
+  ],
+  "backend": {
+    "type": "none"
+  }
+}
